@@ -18,7 +18,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### Recent releases (for project)
 <!-- recent_releases starts -->
-* [Mte90/opencode-auto-resume v1.2.13](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.13) - 2026/12/04
+* [Mte90/opencode-auto-resume v1.2.14](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.14) - 2026/12/09
 * [CodeAtCode/baco-scanner v1.2.0](https://github.com/CodeAtCode/baco-scanner/releases/tag/v1.2.0) - 2026/12/02
 * [Mte90/ToneCraft 1.0.4](https://github.com/Mte90/ToneCraft/releases/tag/1.0.4) - 2026/12/02
 * [Mte90/linus-torvalds-skill data-271026](https://github.com/Mte90/linus-torvalds-skill/releases/tag/data-271026) - 2026/10/27
@@ -34,11 +34,11 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 * [Mte90/publicdomain-checker](https://github.com/Mte90/publicdomain-checker) - 2026/11/24 - Skill with toolset to evaluate multimedia files for digital rights and uploading them to Wiki Commons
 * [Mte90/decky-nexus](https://github.com/Mte90/decky-nexus) - 2026/11/19 (Fork)
 * [Mte90/hermes-firefox-bookmarks](https://github.com/Mte90/hermes-firefox-bookmarks) - 2026/09/21 - Hermes plugin to add support to read Firefox bookmarks
-* [Mte90/espanso](https://github.com/Mte90/espanso) - 2026/09/17 (Fork)
 * [Mte90/django-autopay](https://github.com/Mte90/django-autopay) - 2026/09/09 - Recurring / off-session charge extension for django-payments
 * [Mte90/walden](https://github.com/Mte90/walden) - 2026/09/09 (Fork)
 * [Mte90/models.dev](https://github.com/Mte90/models.dev) - 2026/08/28 (Fork)
 * [CodeAtCode/scartoffina](https://github.com/CodeAtCode/scartoffina) - 2026/08/06 - Skill per agenti AI specializzati nella burocrazia italiana
+* [Mte90/linus-torvalds-skill](https://github.com/Mte90/linus-torvalds-skill) - 2026/08/04 - Distilled Code Reviewer skills/soul from 32k~ email from the kernel newsletter
 <!-- new_repositories ends -->
 </td></tr>
 <tr><td valign="top" style="width: 50%;">
