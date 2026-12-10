@@ -31,6 +31,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### New repositories
 <!-- new_repositories starts -->
+* [Mte90/firefox-learner](https://github.com/Mte90/firefox-learner) - 2026/12/10 - A Skill.md to understand topics that you want to study more using the Firefox history
 * [Mte90/publicdomain-checker](https://github.com/Mte90/publicdomain-checker) - 2026/11/24 - Skill with toolset to evaluate multimedia files for digital rights and uploading them to Wiki Commons
 * [Mte90/decky-nexus](https://github.com/Mte90/decky-nexus) - 2026/11/19 (Fork)
 * [Mte90/hermes-firefox-bookmarks](https://github.com/Mte90/hermes-firefox-bookmarks) - 2026/09/21 - Hermes plugin to add support to read Firefox bookmarks
@@ -38,7 +39,6 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 * [Mte90/walden](https://github.com/Mte90/walden) - 2026/09/09 (Fork)
 * [Mte90/models.dev](https://github.com/Mte90/models.dev) - 2026/08/28 (Fork)
 * [CodeAtCode/scartoffina](https://github.com/CodeAtCode/scartoffina) - 2026/08/06 - Skill per agenti AI specializzati nella burocrazia italiana
-* [Mte90/linus-torvalds-skill](https://github.com/Mte90/linus-torvalds-skill) - 2026/08/04 - Distilled Code Reviewer skills/soul from 32k~ email from the kernel newsletter
 <!-- new_repositories ends -->
 </td></tr>
 <tr><td valign="top" style="width: 50%;">
