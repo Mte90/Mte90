@@ -18,6 +18,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### Recent releases (for project)
 <!-- recent_releases starts -->
+* [Mte90/GH-License 0.4.1](https://github.com/Mte90/GH-License/releases/tag/0.4.1) - 2026/12/10
 * [Mte90/opencode-auto-resume v1.2.14](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.14) - 2026/12/09
 * [CodeAtCode/baco-scanner v1.2.0](https://github.com/CodeAtCode/baco-scanner/releases/tag/v1.2.0) - 2026/12/02
 * [Mte90/ToneCraft 1.0.4](https://github.com/Mte90/ToneCraft/releases/tag/1.0.4) - 2026/12/02
@@ -25,12 +26,12 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 * [CodeAtCode/CodeatCS 1.0.37](https://github.com/CodeAtCode/CodeatCS/releases/tag/1.0.37) - 2026/10/01
 * [regolo-ai/regolo-rubberduck v1.0.10](https://github.com/regolo-ai/regolo-rubberduck/releases/tag/v1.0.10) - 2026/09/01
 * [Mte90/espanso-typofixer 1.0.8](https://github.com/Mte90/espanso-typofixer/releases/tag/1.0.8) - 2026/07/24
-* [regolo-ai/opencode-regolo 1.0.3](https://github.com/regolo-ai/opencode-regolo/releases/tag/1.0.3) - 2026/06/18
 <!-- recent_releases ends -->
 </td><td valign="top" style="width: 50%;">
 
 ### New repositories
 <!-- new_repositories starts -->
+* [Mte90/opencode-learner](https://github.com/Mte90/opencode-learner) - 2026/12/10 - A skill that suggest how to improve your experience with OpenCode reading his sessions
 * [Mte90/firefox-learner](https://github.com/Mte90/firefox-learner) - 2026/12/10 - A Skill.md to understand topics that you want to study more using the Firefox history
 * [Mte90/publicdomain-checker](https://github.com/Mte90/publicdomain-checker) - 2026/11/24 - Skill with toolset to evaluate multimedia files for digital rights and uploading them to Wiki Commons
 * [Mte90/decky-nexus](https://github.com/Mte90/decky-nexus) - 2026/11/19 (Fork)
@@ -38,7 +39,6 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 * [Mte90/django-autopay](https://github.com/Mte90/django-autopay) - 2026/09/09 - Recurring / off-session charge extension for django-payments
 * [Mte90/walden](https://github.com/Mte90/walden) - 2026/09/09 (Fork)
 * [Mte90/models.dev](https://github.com/Mte90/models.dev) - 2026/08/28 (Fork)
-* [CodeAtCode/scartoffina](https://github.com/CodeAtCode/scartoffina) - 2026/08/06 - Skill per agenti AI specializzati nella burocrazia italiana
 <!-- new_repositories ends -->
 </td></tr>
 <tr><td valign="top" style="width: 50%;">
