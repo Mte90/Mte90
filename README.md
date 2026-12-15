@@ -18,8 +18,8 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### Recent releases (for project)
 <!-- recent_releases starts -->
+* [Mte90/opencode-auto-resume v1.2.15](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.15) - 2026/12/15
 * [Mte90/GH-License 0.4.1](https://github.com/Mte90/GH-License/releases/tag/0.4.1) - 2026/12/10
-* [Mte90/opencode-auto-resume v1.2.14](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.14) - 2026/12/09
 * [CodeAtCode/baco-scanner v1.2.0](https://github.com/CodeAtCode/baco-scanner/releases/tag/v1.2.0) - 2026/12/02
 * [Mte90/ToneCraft 1.0.4](https://github.com/Mte90/ToneCraft/releases/tag/1.0.4) - 2026/12/02
 * [Mte90/linus-torvalds-skill data-271026](https://github.com/Mte90/linus-torvalds-skill/releases/tag/data-271026) - 2026/10/27
@@ -45,11 +45,11 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### On my blog
 <!-- blog starts -->
+* [My great-grandmother boxes are on Wikipedia](https://daniele.tech/2026/12/my-great-grandmother-boxes-are-on-wikipedia/) - 2026/12/15
 * [My free software and open source activities of November 2026](https://daniele.tech/2026/12/my-free-software-and-open-source-activities-of-november-2026/) - 2026/12/01
 * [My free software and open source activities of October 2026](https://daniele.tech/2026/11/my-free-software-and-open-source-activities-of-october-2026/) - 2026/11/02
 * [My free software and open source activities of September 2026](https://daniele.tech/2026/10/my-free-software-and-open-source-activities-of-september-2026/) - 2026/10/05
 * [1TB ext4 hdd was unreadable with the help of ChatGPT now works again](https://daniele.tech/2026/09/1tb-ext4-hdd-was-unreadable-with-the-help-of-chatgpt-now-works-again/) - 2026/09/21
-* [Linus Torvalds Skill/Soul or how I distilled the knowledge for code reviews from 32~k emails](https://daniele.tech/2026/09/linus-torvalds-skill-soul-or-how-i-distilled-the-knowledge-for-code-reviews-from-32k-emails/) - 2026/09/10
 <!-- blog ends -->
 More on [daniele.tech](https://daniele.tech/)
 </td><td valign="top" style="width: 50%;">
