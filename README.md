@@ -18,7 +18,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### Recent releases (for project)
 <!-- recent_releases starts -->
-* [Mte90/opencode-auto-resume v1.2.15](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.15) - 2026/12/15
+* [Mte90/opencode-auto-resume v1.2.16](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.16) - 2026/12/17
 * [Mte90/GH-License 0.4.1](https://github.com/Mte90/GH-License/releases/tag/0.4.1) - 2026/12/10
 * [CodeAtCode/baco-scanner v1.2.0](https://github.com/CodeAtCode/baco-scanner/releases/tag/v1.2.0) - 2026/12/02
 * [Mte90/ToneCraft 1.0.4](https://github.com/Mte90/ToneCraft/releases/tag/1.0.4) - 2026/12/02
@@ -31,6 +31,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### New repositories
 <!-- new_repositories starts -->
+* [Mte90/opencode-review-assistant](https://github.com/Mte90/opencode-review-assistant) - 2026/12/17 - Send notes on your diff while OpenCode is working to improve the review process
 * [Mte90/opencode-learner](https://github.com/Mte90/opencode-learner) - 2026/12/10 - A skill that suggest how to improve your experience with OpenCode reading his sessions
 * [Mte90/firefox-learner](https://github.com/Mte90/firefox-learner) - 2026/12/10 - A Skill.md to understand topics that you want to study more using the Firefox history
 * [Mte90/publicdomain-checker](https://github.com/Mte90/publicdomain-checker) - 2026/11/24 - Skill with toolset to evaluate multimedia files for digital rights and uploading them to Wiki Commons
@@ -38,7 +39,6 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 * [Mte90/hermes-firefox-bookmarks](https://github.com/Mte90/hermes-firefox-bookmarks) - 2026/09/21 - Hermes plugin to add support to read Firefox bookmarks
 * [Mte90/django-autopay](https://github.com/Mte90/django-autopay) - 2026/09/09 - Recurring / off-session charge extension for django-payments
 * [Mte90/walden](https://github.com/Mte90/walden) - 2026/09/09 (Fork)
-* [Mte90/models.dev](https://github.com/Mte90/models.dev) - 2026/08/28 (Fork)
 <!-- new_repositories ends -->
 </td></tr>
 <tr><td valign="top" style="width: 50%;">
@@ -65,7 +65,7 @@ More on [daniele.tech](https://daniele.tech/)
 
 ### Downloads for my book
 <!-- book_stats starts -->
-Latest edition total (GitHub) downloads: <h2>1812🎉!</h2>
+Latest edition total (GitHub) downloads: <h2>1817🎉!</h2>
 <!-- book_stats ends --><br>
 🤌 Thanks to everyone (from 🇮🇹)<br><br>
 Pick your copy clicking on the image above!
