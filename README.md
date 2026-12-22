@@ -18,7 +18,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### Recent releases (for project)
 <!-- recent_releases starts -->
-* [Mte90/opencode-auto-resume v1.2.16](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.16) - 2026/12/17
+* [Mte90/opencode-auto-resume v1.2.17](https://github.com/Mte90/opencode-auto-resume/releases/tag/v1.2.17) - 2026/12/21
 * [Mte90/GH-License 0.4.1](https://github.com/Mte90/GH-License/releases/tag/0.4.1) - 2026/12/10
 * [CodeAtCode/baco-scanner v1.2.0](https://github.com/CodeAtCode/baco-scanner/releases/tag/v1.2.0) - 2026/12/02
 * [Mte90/ToneCraft 1.0.4](https://github.com/Mte90/ToneCraft/releases/tag/1.0.4) - 2026/12/02
@@ -65,7 +65,7 @@ More on [daniele.tech](https://daniele.tech/)
 
 ### Downloads for my book
 <!-- book_stats starts -->
-Latest edition total (GitHub) downloads: <h2>1819🎉!</h2>
+Latest edition total (GitHub) downloads: <h2>1820🎉!</h2>
 <!-- book_stats ends --><br>
 🤌 Thanks to everyone (from 🇮🇹)<br><br>
 Pick your copy clicking on the image above!
