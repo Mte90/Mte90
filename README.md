@@ -45,11 +45,7 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### On my blog
 <!-- blog starts -->
-* [My great-grandmother boxes are on Wikipedia](https://daniele.tech/2026/12/my-great-grandmother-boxes-are-on-wikipedia/) - 2026/12/15
-* [My free software and open source activities of November 2026](https://daniele.tech/2026/12/my-free-software-and-open-source-activities-of-november-2026/) - 2026/12/01
-* [My free software and open source activities of October 2026](https://daniele.tech/2026/11/my-free-software-and-open-source-activities-of-october-2026/) - 2026/11/02
-* [My free software and open source activities of September 2026](https://daniele.tech/2026/10/my-free-software-and-open-source-activities-of-september-2026/) - 2026/10/05
-* [1TB ext4 hdd was unreadable with the help of ChatGPT now works again](https://daniele.tech/2026/09/1tb-ext4-hdd-was-unreadable-with-the-help-of-chatgpt-now-works-again/) - 2026/09/21
+
 <!-- blog ends -->
 More on [daniele.tech](https://daniele.tech/)
 </td><td valign="top" style="width: 50%;">
