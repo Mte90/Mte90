@@ -45,7 +45,11 @@ He had an [🇮🇹 podcast](https://daniele.tech/podcast/) about Open Source an
 
 ### On my blog
 <!-- blog starts -->
-
+* [My opinionated AI trends for 2027](https://daniele.tech/2026/12/my-opinionated-ai-trends-for-2027/) - 2026/12/29
+* [My great-grandmother boxes are on Wikipedia](https://daniele.tech/2026/12/my-great-grandmother-boxes-are-on-wikipedia/) - 2026/12/15
+* [My free software and open source activities of November 2026](https://daniele.tech/2026/12/my-free-software-and-open-source-activities-of-november-2026/) - 2026/12/01
+* [My free software and open source activities of October 2026](https://daniele.tech/2026/11/my-free-software-and-open-source-activities-of-october-2026/) - 2026/11/02
+* [My free software and open source activities of September 2026](https://daniele.tech/2026/10/my-free-software-and-open-source-activities-of-september-2026/) - 2026/10/05
 <!-- blog ends -->
 More on [daniele.tech](https://daniele.tech/)
 </td><td valign="top" style="width: 50%;">
@@ -61,7 +65,7 @@ More on [daniele.tech](https://daniele.tech/)
 
 ### Downloads for my book
 <!-- book_stats starts -->
-Latest edition total (GitHub) downloads: <h2>1823🎉!</h2>
+Latest edition total (GitHub) downloads: <h2>1825🎉!</h2>
 <!-- book_stats ends --><br>
 🤌 Thanks to everyone (from 🇮🇹)<br><br>
 Pick your copy clicking on the image above!
